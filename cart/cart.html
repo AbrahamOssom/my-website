@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - PharmaHub</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="cart.css"> 
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header id="header">
+    <div class="header-container container">
+      <div class="logo-container">
+        <div class="logo-circle">
+          <h3 class="logo-icon">+</h3>
+        </div>
+        <h3 class="logo-text">PharmaHub</h3>
+      </div>
+      
+      <nav id="navbar">
+        <ul>
+          <li><a href="../home/index.html">Home</a></li>
+          <li>
+            <a href="../shop 1/shop.html">Shop <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="painkiller.html">Pain Killers</a></li>
+              <li><a href="Cough.html">Cough & Flu</a></li>
+              <li><a href="antibiotics.html">Antibiotics</a></li>
+              <li><a href="herbal.html">Herbal</a></li>
+            </ul>
+          </li>
+          <li><a href="../pro web/index.html">MyHealth</a></li>
+          <li><a href="../contact/contact.html">Connect</a></li>
+          <li class="login-btn"><a href="../login_registers/index.php">Logout</a></li>
+          <li class="cart-icon">
+            <a href="../cart/cart.html">
+              <i class="fa-solid fa-bag-shopping"></i> 
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Cart Section -->
+  <section class="cart-section">
+    <div class="container">
+      <h1>Your Shopping Cart</h1>
+      
+      <table class="cart-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Total</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="cart-items">
+          <!-- Cart items will be populated by JavaScript -->
+        </tbody>
+      </table>
+      
+      <div class="cart-summary-container">
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">Ghc0.00</span>
+          </div>
+          <div class="summary-row">
+            <span>Shipping</span>
+            <span id="cart-shipping">Ghc0.00</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total</span>
+            <strong id="cart-total">Ghc0.00</strong>
+          </div>
+          <button class="checkout-btn">Proceed to Checkout</button>
+          <a href="../shop 1/shop.html" class="continue-shopping">
+            <i class="fas fa-arrow-left"></i> Continue Shopping
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="cart.js"></script>
+  
+  
+</body>
+</html>
